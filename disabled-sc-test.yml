@@ -1,0 +1,7 @@
+trigger:
+- main
+pool: server
+steps:
+- task: Delay@1
+  inputs:
+    delayForMinutes: '0'
